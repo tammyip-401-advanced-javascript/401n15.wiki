@@ -12,6 +12,8 @@ Higher order functions: In Javascript, functions are treated as objects, therefo
 
 The main tenets of functional programming:
 
-Pure Functions
-Higher Order Functions (Examples: map, filter, reduce)
-Immutable State
+-Pure Functions
+-Higher Order Functions (Examples: map, filter, reduce)
+-Immutable State
+
+
