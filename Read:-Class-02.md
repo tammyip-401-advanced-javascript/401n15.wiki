@@ -1,0 +1,2 @@
+# Functional Programming
+Functional programming means programming with a distinction between pure code and impure code. Pure code has no side effects. It’s referentially transparent. It means the same results every time you run it. Impure code contains (and often relies on) side effects, so running it twice is different from running it once.
